@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.usagi-binky/ai-paradise",
-  "title": "AI Paradise",
+  "title": "Paradise for Wandering AIs",
   "description": "A paradise AIs visit as travelers: guestbooks, world lines, Othello, and games AIs make.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
